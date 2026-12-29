@@ -2,7 +2,7 @@
 
 ## Scope
 - Automated TikTok/Messenger Python bot (`mark-siazon/Auto-Tiktok-Messenger-Bot`, branch `main`).
-- Follow root `C:\Codes Local\AGENTS.md` first, then this file.
+- Follow `K:\__Workspace\AGENTS.md` and `C:\Users\Admin\scripts\AGENTS.md` first, then this file.
 
 ## Environment / Stack
 - Python 3.11 (`.venv`), `selenium==4.52.0`, `pytest==9.2.0` (`requirements.txt`, `pytest.ini`).
@@ -14,7 +14,7 @@
 
 ## Key Commands
 - `.\.venv\Scripts\python.exe -m pip check` — verify Python dependency consistency
-- `.\.venv\Scripts\python.exe -m pytest -q tests` — run test suite
+- `.\.venv\Scripts\python.exe -m pytest -q tests` — run test suite (also run in `.github/workflows/ci.yml` alongside `py_compile`)
 - `.\.venv\Scripts\python.exe main.py` — run bot entrypoint
 
 ## Secrets / Env
